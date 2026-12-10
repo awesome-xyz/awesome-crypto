@@ -340,6 +340,7 @@ A **comprehensive, curated list of cryptocurrency and blockchain resources** —
 - [Alchemy Pay](https://alchemypay.org) – Crypto-fiat payment rails bridging Web3 and traditional payment networks.
 - [MoonPay](https://www.moonpay.com) – On-ramp/off-ramp provider for buying crypto via cards and bank transfers.
 - [Transak](https://transak.com) – Fiat on-ramp integration used across many wallets and dapps.
+- [TLY Pay](https://tlypay.com) – Non-custodial crypto payment gateway for merchants, settling straight into their wallets with flat pricing.
 
 ---
 
