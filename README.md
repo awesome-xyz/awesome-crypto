@@ -141,6 +141,7 @@ A **comprehensive, curated list of cryptocurrency and blockchain resources** —
 - [Osmosis](https://osmosis.zone) – Cosmos DEX built for interchain trading using IBC.
 - [THORChain](https://thorchain.org) – Cross-chain liquidity protocol enabling native asset swaps without wrapped tokens.
 - [KyberSwap](https://kyberswap.com) – Multi-chain DEX aggregator with liquidity programs and advanced routing.
+- [Bitpont](https://www.bitpont.com/bridge/) – Compare cross-chain swap routes by destination token, minimum received and fees before signing in a wallet.
 
 ---
 
