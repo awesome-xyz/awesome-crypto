@@ -60,6 +60,7 @@ A **comprehensive, curated list of cryptocurrency and blockchain resources** —
 - [BNB Chain](https://www.bnbchain.org) – EVM ecosystem with wide adoption for DeFi and high-frequency retail usage.
 - [Hedera](https://hedera.com) – Hashgraph-based public network with enterprise governance and strong throughput claims.
 - [IOTA](https://www.iota.org) – DAG-oriented network focused on IoT and feeless transfers in certain architectures.
+- [UMIQO](https://umiqo.technology/) – Layer 1 blockchain for peer-to-peer payments in UMIQ, with no network fee on standard public transfers.
 
 ---
 
