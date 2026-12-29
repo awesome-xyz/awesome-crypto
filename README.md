@@ -235,6 +235,7 @@ A **comprehensive, curated list of cryptocurrency and blockchain resources** —
 - [IntoTheBlock](https://www.intotheblock.com) – Professional-grade analytics with ML-driven indicators and risk metrics.
 - [Arkham](https://arkhamintelligence.com) – Entity-based wallet intelligence and attribution-driven blockchain exploration.
 - [CoinMetrics](https://coinmetrics.io) – Institutional crypto data for network metrics, market data, and research datasets.
+- [Whitelist Media](https://whitelist1.media/en/) – Compares perpetual futures funding rates across exchanges and charts how spreads change over time.
 - [Kaiko](https://www.kaiko.com) – Market data provider specializing in exchange-grade datasets and institutional feeds.
 - [CryptoCompare](https://www.cryptocompare.com) – Market data, indices, and exchange analytics for traders and analysts.
 - [The Graph](https://thegraph.com) – Indexing protocol enabling efficient querying of on-chain data for dapps.
